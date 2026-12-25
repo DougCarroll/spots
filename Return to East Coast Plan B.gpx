@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:uuidx="http://www.garmin.com/xmlschemas/IdentifierExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema" creator="Burnt Toast GPX Creator" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/IdentifierExtension/v1 http://www.garmin.com/xmlschemas/IdentifierExtension.xsd">
+  <metadata>
+    <author>
+      <name>Burnt Toast</name>
+      <email id="doug" domain="svburnttoast.com"/>
+    </author>
+    <copyright author="Douglas Carroll">
+      <year>2026</year>
+    </copyright>
+    <link href="https://svburnttoast.com/">
+      <text>SV Burnt Toast</text>
+    </link>
+    <time>2026-12-25T14:36:46.000Z</time>
+    <bounds minlat="21.016667" minlon="-76.716667" maxlat="23.383333" maxlon="-73.733333"/>
+  </metadata>
+  <rte>
+    <name>Return to East Coast Plan B</name>
+    <extensions>
+      <uuidx:uuid>1ef34c2e-772d-44a8-a297-7ad129ebed06</uuidx:uuid>
+    </extensions>
+    <rtept lat="21.016667" lon="-73.733333">
+      <name>Great Inagua</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.133333" lon="-75.691667">
+      <name>South Rock</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.234833" lon="-75.759833">
+      <name>Hog Point</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.287500" lon="-75.839167">
+      <name>Margaret Shoal</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.341667" lon="-75.828333">
+      <name>Raccoon Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.422500" lon="-75.845833">
+      <name>Buenavista Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.485000" lon="-75.876667">
+      <name>Nurse Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.620000" lon="-75.916667">
+      <name>Seal Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.748333" lon="-75.916667">
+      <name>Jamaica Spit</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.791667" lon="-75.928333">
+      <name>Man of War (SW)</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.816667" lon="-75.928333">
+      <name>Man of War (NW)</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.908333" lon="-75.877500">
+      <name>Flamingo Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.900000" lon="-76.125000">
+      <name>Middle Ground</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.236667" lon="-76.536667">
+      <name>Lark Channel (SE)</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.383333" lon="-76.716667">
+      <name>Lark Channel (NW)</name>
+      <sym>WayPoint</sym>
+    </rtept>
+  </rte>
+</gpx>

@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:uuidx="http://www.garmin.com/xmlschemas/IdentifierExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema" creator="Burnt Toast GPX Creator" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/IdentifierExtension/v1 http://www.garmin.com/xmlschemas/IdentifierExtension.xsd">
+  <metadata>
+    <author>
+      <name>Burnt Toast</name>
+      <email id="doug" domain="svburnttoast.com"/>
+    </author>
+    <copyright author="Douglas Carroll">
+      <year>2026</year>
+    </copyright>
+    <link href="https://svburnttoast.com/">
+      <text>SV Burnt Toast</text>
+    </link>
+    <time>2026-12-25T14:18:33.000Z</time>
+    <bounds minlat="21.016667" minlon="-76.210000" maxlat="23.658333" maxlon="-73.733333"/>
+  </metadata>
+  <rte>
+    <name>Return to East Coast Plan A</name>
+    <extensions>
+      <uuidx:uuid>aaf38e4b-fece-4375-aad0-3f302d1fb811</uuidx:uuid>
+    </extensions>
+    <rtept lat="21.016667" lon="-73.733333">
+      <name>Great Inagua</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.116667" lon="-74.350000">
+      <name>Castle Island</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.531667" lon="-74.375000">
+      <name>Windsor Point</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="22.841667" lon="-74.866667">
+      <name>South Point</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.162500" lon="-75.362500">
+      <name>Nuevitas Rocks</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.337500" lon="-75.525000">
+      <name>Comer West</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.420000" lon="-76.033333">
+      <name>Coakley Cay</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.470000" lon="-76.083333">
+      <name>Duck Cays</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.566667" lon="-76.083333">
+      <name>Rocky Point</name>
+      <sym>WayPoint</sym>
+    </rtept>
+    <rtept lat="23.658333" lon="-76.210000">
+      <name>East Barracouta Rocks</name>
+      <sym>WayPoint</sym>
+    </rtept>
+  </rte>
+</gpx>
